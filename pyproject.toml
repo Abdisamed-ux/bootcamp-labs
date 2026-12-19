@@ -1,0 +1,24 @@
+[project]
+name = "bootcamp-labs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abdisamed", email = "abdisamed920@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+bootcamp-labs = "bootcamp_labs:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
